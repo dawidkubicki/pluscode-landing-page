@@ -23,6 +23,7 @@ export default function CompanyFacts({
     [labels.krs, COMPANY.krs],
     [labels.nip, COMPANY.nip],
     [labels.regon, COMPANY.regon],
+    [labels.duns, COMPANY.duns],
     [
       labels.email,
       <a key="email" href={`mailto:${COMPANY.email}`} className="pc-link">

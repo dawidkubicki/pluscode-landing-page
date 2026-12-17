@@ -17,6 +17,8 @@ export const COMPANY = {
   krs: "0000811470",
   nip: "PL7812002984",
   regon: "384741150",
+  /** Dun & Bradstreet's D-U-N-S Number. D-U-N-S is their registered mark. */
+  duns: "851329171",
   email: "contact@pluscode.io",
   linkedin: "https://www.linkedin.com/company/pluscodeio/",
 } as const;

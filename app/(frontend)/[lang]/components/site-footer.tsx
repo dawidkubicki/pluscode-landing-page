@@ -95,7 +95,9 @@ export default function SiteFooter({
               </li>
             </ul>
           </nav>
-          <p className="w-full text-grey lg:ml-auto lg:w-auto">{footer.registry}</p>
+          <p className="w-full text-grey lg:ml-auto lg:w-auto">
+            {footer.registry} · {company.duns}: {COMPANY.duns}
+          </p>
         </div>
       </Container>
     </footer>

@@ -178,6 +178,7 @@ export async function llmsText(variant: "short" | "full"): Promise<string> {
     `- ${labels.krs}: ${COMPANY.krs}`,
     `- ${labels.nip}: ${COMPANY.nip}`,
     `- ${labels.regon}: ${COMPANY.regon}`,
+    `- ${labels.duns}: ${COMPANY.duns}`,
     `- ${labels.email}: ${oneLine(contact.email) || COMPANY.email}`,
   );
   if (oneLine(contact.phone)) add(`- ${labels.phone}: ${oneLine(contact.phone)}`);

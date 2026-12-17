@@ -107,6 +107,7 @@ export function organizationLd(locale: Locale): Ld {
     description: dict.meta.description,
     email: COMPANY.email,
     vatID: COMPANY.nip,
+    duns: COMPANY.duns,
     // The two register numbers schema.org has no property of their own for.
     identifier: [
       { "@type": "PropertyValue", propertyID: "KRS", value: COMPANY.krs },
